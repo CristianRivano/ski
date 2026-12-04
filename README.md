@@ -1,2 +1,1 @@
-# ski
-Huellas en la montaña
+Pruebalo en http://rivano.click/ski/
